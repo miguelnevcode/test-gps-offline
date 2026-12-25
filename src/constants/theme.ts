@@ -14,6 +14,9 @@ export const Colors = {
     backgroundElement: '#F0F0F3',
     backgroundSelected: '#E0E1E6',
     textSecondary: '#60646C',
+    ok: '#1B7A45',
+    warn: '#8F5400',
+    bad: '#B3261E',
   },
   dark: {
     text: '#ffffff',
@@ -21,8 +24,14 @@ export const Colors = {
     backgroundElement: '#212225',
     backgroundSelected: '#2E3135',
     textSecondary: '#B0B4BA',
+    ok: '#5CCB8B',
+    warn: '#F0B35A',
+    bad: '#FF8A80',
   },
 } as const;
+
+/** Verde profundo para acciones principales, según el brief de diseño. */
+export const Primary = '#1E4D3A';
 
 export type ThemeColor = keyof typeof Colors.light & keyof typeof Colors.dark;
 
